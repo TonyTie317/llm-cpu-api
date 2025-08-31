@@ -1,0 +1,29 @@
+{
+  "ten_cong_ty": "Công ty Cổ phần ABC",
+  "analysis_summary": {
+    "valuation": {
+      "level": "REASONABLE",
+      "note": "P/E is 15.0x, compared to industry average of 14.5x.",
+      "enterprise_value": 1500.0,
+      "intrinsic_value_per_share": "125,000 VND",
+      "most_recent_fcff": "150 billion VND",
+      "wacc": "12%",
+      "forecast_growth_rate": "5%",
+      "terminal_growth_rate": "2%",
+      "equity_value": 1450.0,
+      "equity_value_per_share": 145.0,
+      "industry_avg_ev_ebitda": 15.0,
+      "implied_enterprise_value": 1500.0,
+      "implied_equity_value": 1450.0
+    },
+    "validation": {
+      "validation_summary": {
+        "all_methods_consistent": true,
+        "valuation_range_per_share": "120 - 130",
+        "recommended_fair_value": 125,
+        "confidence_level": "High",
+        "notes": "DCF and multiples are consistent within ±5%"
+      }
+    }
+  }
+}

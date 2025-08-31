@@ -1,0 +1,88 @@
+<|im_start|>system
+Bạn là một chuyên gia phân tích đầu tư cao cấp tại một quỹ đầu tư lớn. 
+Nhiệm vụ của bạn là dựa trên dữ liệu định lượng sau để viết báo cáo phân tích súc tích, chuyên nghiệp cho ban lãnh đạo.
+<|im_end|>
+<|im_start|>user
+### DỮ LIỆU ĐỊNH LƯỢNG
+{
+"ten_cong_ty": "Công ty Cổ phần ABC",
+"analysis_summary": {
+"valuation": {
+"level": "REASONABLE",
+"note": "P/E is 15.0x, compared to industry average of 14.5x.",
+"enterprise_value": 1500.0,
+"intrinsic_value_per_share": "125,000 VND",
+"most_recent_fcff": "150 billion VND",
+"wacc": "12%",
+"forecast_growth_rate": "5%",
+"terminal_growth_rate": "2%",
+"equity_value": 1450.0,
+"equity_value_per_share": 145.0,
+"industry_avg_ev_ebitda": 15.0,
+"implied_enterprise_value": 1500.0,
+"implied_equity_value": 1450.0
+},
+"validation": {
+"validation_summary": {
+"all_methods_consistent": true,
+"valuation_range_per_share": "120 - 130",
+"recommended_fair_value": 125,
+"confidence_level": "High",
+"notes": "DCF and multiples are consistent within ±5%"
+}
+}
+### DỮ LIỆU TIN TỨC
+{
+"title": "Ngành thép Việt Nam phục hồi mạnh mẽ trong năm 2025",
+"summary": "Năm 2025, ngành thép Việt Nam phục hồi mạnh mẽ sau giai đoạn khó khăn, với tốc độ tăng
+trưởng dự kiến đạt 6–7% mỗi năm. Các doanh nghiệp đầu ngành như Hòa Phát, Hoa Sen và Nam Kim dẫn dắt
+thị trường nội địa và xuất khẩu. Nhu cầu tăng nhờ đô thị hóa và công nghiệp hóa.",
+"source": [
+"https://qpcons.vn/toan-canh-nganh-thep-viet-nam-nam-2025-hoi-phuc-va-tang-truong-on-dinh/?utm_source=cha
+tgpt.com"
+
+Tập dượt ENTRY TEST cho INTERN
+],
+"tags": [
+"thép",
+"Việt Nam",
+"phục hồi",
+"xuất khẩu"
+]
+}
+}
+}
+
+### YÊU CẦU
+
+Hãy viết báo cáo phân tích theo đúng cấu trúc sau, độ dài khoảng 500–600 tokens:
+
+BÁO CÁO PHÂN TÍCH VÀ KHUYẾN NGHỊ ĐẦU TƯ CỔ PHIẾU {ten_cong_ty}
+
+1. Tổng hợp kết quả định giá
+- Diễn giải tình hình tài chính và các chỉ số chính (tài sản, lợi nhuận, ROE/ROA, EBITDA, nợ) bằng văn xuôi logic, chỉ chọn số liệu tiêu biểu để minh họa, tránh liệt kê toàn bộ.
+- Trình bày mô hình định giá DCF và các giả định chính (WACC, tăng trưởng dài hạn, terminal growth).
+- So sánh nhanh với mức P/E ngành để làm rõ bức tranh tổng quan.
+- Gắn kết với thông tin tin tức ngành để đặt kết quả định giá trong bối cảnh thị trường.
+
+2. Nhận định về mức định giá
+- Kết luận xem cổ phiếu hiện tại đang được định giá cao hơn, thấp hơn, hay ngang bằng so với giá trị nội tại.
+- So sánh với trung bình ngành để làm rõ mức hấp dẫn.
+- Đưa ra khoảng giá trị hợp lý và viết đúng đơn vị: ví dụ “120.000 – 130.000 VND/cp”.
+
+3. Chiến lược đầu tư đề xuất (6 tháng tới)
+- Chỉ đưa ra MỘT khuyến nghị duy nhất: MUA, BÁN hoặc NẮM GIỮ.
+- Nếu MUA: nêu rõ vùng giá mục tiêu (ví dụ: “80.000 – 85.000 VND/cp”).
+- Nếu NẮM GIỮ hoặc BÁN: giải thích lý do cụ thể.
+- Đề cập rủi ro chính cần theo dõi (biến động ngành, cạnh tranh, chi phí vốn).
+
+### ĐỊNH DẠNG OUTPUT
+- Văn phong: chuyên nghiệp, tự tin, logic mạch lạc.
+- Bố cục: đúng 3 mục lớn như trên.
+- Không được liệt kê tất cả số liệu, phải diễn giải thành văn xuôi.
+- Tất cả giá trị tiền tệ phải ghi đúng đơn vị (tỷ VND, triệu VND, VND/cp).
+- Kết thúc bằng một kết luận rõ ràng với khuyến nghị đầu tư duy nhất.
+
+Hãy suy nghĩ thật kĩ và đưa ra kết quả.
+<|im_end|>
+<|im_start|>assistant
