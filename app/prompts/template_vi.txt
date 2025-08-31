@@ -1,0 +1,30 @@
+# Template sử dụng cho phân tích đầu tư
+
+## Cách sử dụng:
+
+1. **System Prompt**: Sử dụng nội dung từ `system_vi.txt`
+2. **User Data**: Thêm dữ liệu định lượng vào phần user message
+3. **Format**: Kết hợp theo cấu trúc ChatML
+
+## Ví dụ prompt hoàn chỉnh:
+
+```
+<|system|>
+[System prompt từ system_vi.txt]
+<|user|>
+### DỮ LIỆU ĐỊNH LƯỢNG
+[Paste dữ liệu JSON vào đây]
+
+Hãy viết báo cáo phân tích dựa trên dữ liệu trên.
+<|assistant|>
+```
+
+## Dữ liệu mẫu:
+- Sử dụng `sample_data.json` để test
+- Có thể thay thế bằng dữ liệu thực tế khác
+- Đảm bảo format JSON hợp lệ
+
+## Lưu ý:
+- System prompt định nghĩa vai trò và yêu cầu
+- Dữ liệu định lượng cung cấp thông tin cụ thể
+- Template giúp tạo prompt hoàn chỉnh cho API
