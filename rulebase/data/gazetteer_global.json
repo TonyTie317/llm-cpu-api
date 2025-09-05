@@ -1,0 +1,8 @@
+{
+  "AAPL": ["AAPL", "Apple", "Apple Inc", "Apple Incorporated"],
+  "GOOGL": ["GOOGL", "GOOG", "Google", "Alphabet"],
+  "MSFT": ["MSFT", "Microsoft", "Microsoft Corp"],
+  "TSLA": ["TSLA", "Tesla", "Tesla Inc"],
+  "AMZN": ["AMZN", "Amazon"],
+  "NVDA": ["NVDA", "NVIDIA"]
+}

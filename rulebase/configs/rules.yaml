@@ -1,0 +1,128 @@
+# priority: số lớn = ưu tiên cao hơn
+- name: r_compare_multi
+  priority: 70
+  when:
+    any:
+      - contains_any: ["so sánh","so sanh","compare","vs","đối chiếu","doi chieu"]
+  extractors:
+    - gazetteer_companies
+  constraints:
+    min_companies: 2
+  output:
+    intent: stock_compare
+    level: comp-001
+    keyword_from: companies[:]
+
+- name: r_stock_analysis
+  priority: 50
+  when:
+    any:
+      - contains_any: ["phân tích","phan tich","đánh giá","danh gia","mua","bán","ban","hold","khuyến nghị","khuyen nghi","buy","sell","hold"]
+  extractors:
+    - gazetteer_company_any
+    - ticker_regex
+  constraints:
+    min_companies: 1
+    max_companies: 1
+  output:
+    intent: stock_analysis
+    level: ana-001
+    keyword_from: companies[0]
+
+- name: r_out_of_scope
+  priority: 10
+  when:
+    any:
+      - contains_any: ["thời tiết","nhiet do","nhiệt độ","bão","bao","ufo","người ngoài hành tinh","nguoi ngoai hanh tinh"]
+  output:
+    intent: out_of_scope
+    level: sorry-001
+    keyword: null
+# priority: số lớn = ưu tiên cao hơn
+- name: r_ta_vs_via_vua
+  priority: 90
+  when:
+    all:
+      - contains_any: ["tradingagent","trading agent","trading-agent"]
+      - contains_any: ["via","vua"]
+  extractors:
+    - gazetteer_company_any
+  output:
+    intent: tradingagent_compare
+    level: comp-002-ta-via
+    keyword_from: companies[0]
+
+- name: r_pe_upload
+  priority: 80
+  when:
+    all:
+      - regex: "(?i)\\b(p/?e|định giá\\s*pe|mô hình\\s*p/?e)\\b"
+      - contains_any: ["đính kèm","dinh kem","upload","file","BCTC","bao cao tai chinh"]
+  output:
+    intent: pe_valuation
+    level: pe-001
+    keyword: "break pdf"
+
+- name: r_compare_multi
+  priority: 70
+  when:
+    any:
+      - contains_any: ["so sánh","so sanh","compare","vs","đối chiếu","doi chieu"]
+  extractors:
+    - gazetteer_companies
+  constraints:
+    min_companies: 2
+  output:
+    intent: stock_compare
+    level: comp-001
+    keyword_from: companies[:]
+
+- name: r_sim_amount_months
+  priority: 65
+  when:
+    all:
+      - regex: "(?i)(\\d[\\d\\., ]*\\s*(triệu|tỷ|tỉ|k|usd|vnd|\\$))"
+      - regex: "(?i)(trong|sau)\\s*([3-6])\\s*tháng"
+  extractors:
+    - gazetteer_company_any
+  output:
+    intent: investment_simulation
+    level: sil-001-3
+    keyword_from: companies[0]
+
+- name: r_top10
+  priority: 60
+  when:
+    all:
+      - regex: "(?i)(top\\s*10|10\\s*mã|mười mã)"
+      - contains_any: ["ipo","preipo","hot","nổi nhất","noi nhat"]
+  output:
+    intent: query_toplist
+    level: qry-10
+    keyword: null
+
+- name: r_stock_analysis
+  priority: 50
+  when:
+    any:
+      - contains_any: ["phân tích","phan tich","đánh giá","danh gia","mua","bán","ban","hold","khuyến nghị","khuyen nghi","buy","sell","hold"]
+  extractors:
+    - gazetteer_company_any
+    - ticker_regex
+  constraints:
+    min_companies: 1
+    max_companies: 1
+  output:
+    intent: stock_analysis
+    level: ana-001
+    keyword_from: companies[0]
+
+- name: r_out_of_scope
+  priority: 10
+  when:
+    any:
+      - contains_any: ["thời tiết","nhiet do","nhiệt độ","bão","bao","ufo","người ngoài hành tinh","nguoi ngoai hanh tinh"]
+  output:
+    intent: out_of_scope
+    level: sorry-001
+    keyword: null

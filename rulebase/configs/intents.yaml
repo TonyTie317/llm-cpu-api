@@ -1,0 +1,28 @@
+# Intent dễ đọc + mapping level kỹ thuật
+- intent: stock_analysis
+  description: Phân tích 1 mã cổ phiếu và khuyến nghị MUA/BÁN/HOLD
+  level: ana-001
+
+- intent: stock_compare
+  description: So sánh 2–3 mã cổ phiếu
+  level: comp-001
+
+- intent: pe_valuation
+  description: Định giá theo P/E, thường kèm báo cáo đính kèm
+  level: pe-001
+
+- intent: tradingagent_compare
+  description: So sánh kết quả TradingAgent với VIA/VUA
+  level: comp-002-ta-via
+
+- intent: investment_simulation
+  description: Giả định đầu tư theo số tiền và số tháng
+  level: sil-001-3
+
+- intent: query_toplist
+  description: Hỏi top 10 IPO/PreIPO hot
+  level: qry-10
+
+- intent: out_of_scope
+  description: Ngoài phạm vi PreIPO/đầu tư
+  level: sorry-001

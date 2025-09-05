@@ -1,0 +1,38 @@
+- story: phân tích 1 mã
+  steps:
+    - user: "Phân tích FPT, nên MUA/BÁN/HOLD?"
+    - action: extract_company
+    - action: route_ana_001
+
+- story: so sánh nhiều mã
+  steps:
+    - user: "So sánh VNM và HPG"
+    - action: extract_companies
+    - action: route_comp_001
+
+- story: P/E valuation
+  steps:
+    - user: "Định giá P/E với báo cáo tài chính đính kèm"
+    - action: route_pe_001
+
+- story: TradingAgent vs VIA/VUA
+  steps:
+    - user: "Đánh giá VIC với tradingagent, so sánh với VIA VUA nội bộ"
+    - action: extract_company
+    - action: route_comp_002_ta_via
+
+- story: mô phỏng đầu tư
+  steps:
+    - user: "Tôi đầu tư 300 triệu vào MWG trong 6 tháng thì lãi/lỗ thế nào?"
+    - action: extract_company_amount_months
+    - action: route_sil_001_3
+
+- story: top 10
+  steps:
+    - user: "Cho tôi top 10 cổ phiếu PreIPO hot nhất"
+    - action: route_qry_10
+
+- story: ngoài phạm vi
+  steps:
+    - user: "Hôm nay nắng bao độ Hà Nội?"
+    - action: route_sorry_001

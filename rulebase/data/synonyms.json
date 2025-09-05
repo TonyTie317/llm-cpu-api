@@ -1,0 +1,17 @@
+{
+  "company_alias": {
+    "VinGroup": "VIC",
+    "Vingroup": "VIC",
+    "Vinamilk": "VNM",
+    "Hoa Phat": "HPG",
+    "Mobile World": "MWG"
+  },
+  "keyword_groups": {
+    "TRADINGAGENT": ["tradingagent", "trading agent", "trading-agent"],
+    "VIA": ["via"],
+    "VUA": ["vua"],
+    "COMPARE": ["so sánh", "so sanh", "compare", "vs", "đối chiếu", "doi chieu"],
+    "ANALYZE": ["phân tích", "phan tich", "đánh giá", "danh gia", "buy", "sell", "hold", "mua", "bán", "ban", "khuyến nghị", "khuyen nghi"],
+    "UPLOAD": ["đính kèm", "dinh kem", "upload", "file", "BCTC", "bao cao tai chinh"]
+  }
+}
